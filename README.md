@@ -4,6 +4,10 @@
 
 [Benchmark](https://mera.a-ai.ru/ru) for the Russian language for evaluating fundamental models
 
+## Armenian sources
+
+- [hushamadyan](https://www.houshamadyan.org/arm/search.html?tx_kesearch_pi1%5Bsword%5D=Ոսկանեան&cHash=99f7056a36171c0b93bacb2d0e295807)
+
 ## Eastern
 
 ### Corpuses

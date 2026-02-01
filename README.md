@@ -66,6 +66,8 @@
 - [Union Catalog of Armenian Libraries](https://armunicat.nla.am/cgi-bin/koha/opac-main.pl)
 - [YSU publishing house](http://publishing.ysu.am/en/home), 4409 books
 - [Армянская Апостольская Церковь Санкт-Петербурга, духовная литература](http://armenian-church.org/biblioteka/dukhovnaya-literatura) 36 books
+- [Index of Digitized Armenian Manuscripts](https://www.armenian-manuscripts-index.com/) 2579 manuscripts
+- [Digital Bodleian](https://digital.bodleian.ox.ac.uk/collections/armenian/) 94 books
 
 # Website with books from other resources
 - [Haybook](https://haybook.wordpress.com/)
